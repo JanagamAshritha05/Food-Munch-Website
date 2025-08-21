@@ -1,0 +1,57 @@
+.navbar-image {
+    height: 66px;
+    width: 106px;
+}
+
+.nav-bg {
+    background-color: #0C0521;
+}
+
+#navitem1 {
+    color: white;
+}
+
+#navitem2 {
+    color: white;
+}
+
+#navitem3 {
+    color: white;
+}
+
+#navitem4 {
+    color: white;
+}
+
+.banner-section-bg-container {
+    background-image: url("https://assets.ccbp.in/frontend/responsive-website/landing-section-bg.png");
+    background-size: cover;
+    height: 120vh;
+}
+
+.banner-heading {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.offer {
+    color: #FFDDA9;
+    font-size: 35px;
+}
+
+.banner-paragraph {
+    color: white;
+    font-size: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.custom-button {
+    color: #0C0521;
+    font-size: 12px;
+    background-color: #FFDDA9;
+    border-radius: 16px;
+    height: 40px;
+    width: 100px;
+}

@@ -1,0 +1,30 @@
+.features-section {
+    text-align: center;
+}
+
+.features-heading {
+    color: #323f4b;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.features-caption {
+    color: #9aa5b1;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.image {
+    height: 50px;
+    width: 50px;
+}
+
+.text-container-heading {
+    color: #323f4b;
+    font-size: 18px;
+}
+
+.text-container-caption {
+    color: #7b8794;
+    font-size: 12px;
+}

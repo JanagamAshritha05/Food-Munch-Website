@@ -1,0 +1,11 @@
+.heading {
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.image {
+    height: 80px;
+    width: 70px;
+    margin-right: 10px;
+}

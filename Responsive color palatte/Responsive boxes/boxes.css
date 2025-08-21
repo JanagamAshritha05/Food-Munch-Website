@@ -1,0 +1,14 @@
+.heading {
+    font-size: 28px;
+}
+
+.color-box {
+    padding: 10px;
+}
+
+.color-name {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 30px;
+}

@@ -1,0 +1,31 @@
+div {
+    background-color: lightgray;
+  }
+  .language-container {
+    text-align: center;
+    padding: 40px;
+  }
+  h1 {
+    color: orange;
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+  }
+  .blue-text {
+    color: blue;
+  }
+  .language-description {
+    font-family: "Roboto";
+    font-size: 16px;
+  }
+  #description {
+    font-size: 20px;
+  }
+  button {
+    font-family: "Roboto";
+    width: 100px;
+    height: 30px;
+    border-width: 0px;
+    border-radius: 5px;
+  }
+  

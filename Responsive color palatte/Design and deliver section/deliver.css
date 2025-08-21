@@ -1,0 +1,18 @@
+
+.image {
+    height: 80px;
+    width: 100px;
+    margin-top: 40px;
+}
+
+.heading {
+    color: #323f4b;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+.paragraph {
+    color: #7b8794;
+    font-size: 15px;
+}
